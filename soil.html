@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel = "stylesheet" type = "text/css" href = "soil.css'> 
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Crop Recommendation</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>AI-Based Crop Recommendation System</h1>
+  </header>
+
+  <section id="input-section">
+    <h2>Enter Soil and Weather Data</h2>
+    <form id="dataForm">
+      <label>Location:</label>
+      <input type="text" id="location" required />
+
+      <label>Nitrogen (N %):</label>
+      <input type="number" id="nitrogen" required />
+
+      <label>Phosphorus (P %):</label>
+      <input type="number" id="phosphorus" required />
+
+      <label>Potassium (K %):</label>
+      <input type="number" id="potassium" required />
+
+      <label>Soil pH:</label>
+      <input type="number" step="0.1" id="ph" required />
+
+      <label>Moisture (%):</label>
+      <input type="number" id="moisture" required />
+
+      <button type="submit">Get Recommendation</button>
+    </form>
+  </section>
+
+  <section id="output-section">
+    <h2>Recommended Crops</h2>
+    <div id="result"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
